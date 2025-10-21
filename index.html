@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Terms & Conditions — MinuteMech.shop</title>
+  <meta name="description" content="Terms & Conditions for MinuteMech.shop — bicycles, accessories, repair tools and more." />
+  <style>
+    /* Reset */
+    :root{
+      --bg1: linear-gradient(135deg, rgba(7,21,36,1) 0%, rgba(16,24,44,1) 100%);
+      --glass: rgba(255,255,255,0.06);
+      --glass-2: rgba(255,255,255,0.03);
+      --accent: rgba(63, 191, 191, 0.95);
+      --muted: rgba(255,255,255,0.75);
+      --card-radius: 18px;
+      --max-width: 980px;
+      --glass-border: rgba(255,255,255,0.08);
+    }
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+    body{
+      min-height:100%;background:var(--bg1);
+      color: #e6eef8;display:flex;align-items:center;justify-content:center;padding:40px 20px;line-height:1.6;
+      overflow-y:auto;
+    }
+
+    /* Soft animated background blobs */
+    .bg-blobs{
+      position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+    }
+    .blob{position:absolute;filter:blur(60px);opacity:0.55;mix-blend-mode:screen;transform:translate3d(0,0,0);}
+    .blob.a{width:520px;height:520px;background:radial-gradient(circle at 30% 30%, rgba(63,191,191,0.45), rgba(63,191,191,0.12) 35%, transparent 60%);left:-10%;top:-10%;animation:floatA 16s ease-in-out infinite;}
+    .blob.b{width:420px;height:420px;background:radial-gradient(circle at 70% 70%, rgba(120,71,255,0.3), rgba(120,71,255,0.08) 35%, transparent 60%);right:-8%;bottom:-8%;animation:floatB 18s ease-in-out infinite;}
+    @keyframes floatA{0%{transform:translateY(0) rotate(0)}50%{transform:translateY(30px) rotate(6deg)}100%{transform:translateY(0) rotate(0)}}
+    @keyframes floatB{0%{transform:translateY(0) rotate(0)}50%{transform:translateY(-40px) rotate(-6deg)}100%{transform:translateY(0) rotate(0)}}
+
+    /* Page container - liquid glass feel */
+    .wrap{position:relative;z-index:2;max-width:var(--max-width);width:100%;}
+    .card{
+      backdrop-filter: blur(10px) saturate(120%);
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border: 1px solid var(--glass-border);
+      border-radius: var(--card-radius);padding:28px;box-shadow:0 10px 40px rgba(3,6,23,0.6);
+      display:block;transition:transform .45s cubic-bezier(.2,.9,.25,1), box-shadow .45s;overflow:hidden
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:0 22px 60px rgba(3,6,23,0.7)}
+
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{width:64px;height:64px;border-radius:12px;display:inline-grid;place-items:center;font-weight:700;font-size:18px;background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.06);}
+    h1{margin:0;font-size:22px;letter-spacing:-0.2px}
+    .meta{margin-left:auto;text-align:right;color:var(--muted);font-size:13px}
+
+    nav.toc{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 18px}
+    nav.toc a{font-size:13px;color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:12px;border:1px solid transparent;transition:all .18s}
+    nav.toc a:hover{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-color:rgba(255,255,255,0.04)}
+
+    .content h2{color:#fff;margin-top:20px;margin-bottom:8px;font-size:16px}
+    .content p, .content li{color:rgba(230,238,248,0.95);font-size:14px}
+    .content ul{padding-left:18px}
+    .muted{color:var(--muted);font-size:13px}
+
+    .actions{display:flex;gap:8px;margin-top:20px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);cursor:pointer;font-weight:600}
+    .btn.primary{background:linear-gradient(90deg,var(--accent), rgba(90,180,180,0.9));color:#032;box-shadow:0 8px 30px rgba(63,191,191,0.12);border:none}
+
+    footer{margin-top:22px;color:var(--muted);font-size:13px;border-top:1px dashed rgba(255,255,255,0.03);padding-top:14px}
+
+    /* Responsive */
+    @media (max-width:720px){
+      body{padding:24px 14px}
+      .card{padding:18px}
+      h1{font-size:18px}
+    }
+
+    /* Smooth anchor scroll */
+    html{scroll-behavior:smooth}
+
+    /* Small print */
+    .note{font-size:13px;color:rgba(230,238,248,0.78)}
+
+    /* Print-friendly */
+    @media print{
+      body{background:white;color:black}
+      .blob,.actions,nav.toc{display:none}
+      .card{background:white;border:none;box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob a"></div>
+    <div class="blob b"></div>
+  </div>
+
+  <div class="wrap">
+    <article class="card" role="article" aria-labelledby="terms-title">
+      <header>
+        <div class="logo">MM</div>
+        <div>
+          <h1 id="terms-title">Terms &amp; Conditions</h1>
+          <div class="muted">MinuteMech.shop — Bicycles · Accessories · Tools</div>
+        </div>
+        <div class="meta">
+          <div>Last Updated</div>
+          <div style="font-weight:700">October 21, 2025</div>
+        </div>
+      </header>
+
+      <nav class="toc" aria-label="In-page navigation">
+        <a href="#general">General</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#products">Products</a>
+        <a href="#orders">Orders &amp; Payments</a>
+        <a href="#shipping">Shipping</a>
+        <a href="#returns">Returns</a>
+        <a href="#warranty">Warranty</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section class="content">
+        <h2 id="general">1. General Information</h2>
+        <p>Welcome to <strong>MinuteMech.shop</strong>. By accessing or purchasing from our website (<a href="https://www.minutemech.shop" style="color:inherit;opacity:0.95">https://www.minutemech.shop</a>) you agree to these Terms &amp; Conditions. Please read them carefully before using our services.</p>
+
+        <h2 id="eligibility">2. Eligibility</h2>
+        <p>By using this website you confirm that you are at least 18 years of age or have the consent of a parent or guardian. We reserve the right to refuse service to anyone for any lawful reason at our discretion.</p>
+
+        <h2 id="products">3. Products &amp; Services</h2>
+        <p>We make every effort to display accurate product information — including pricing, descriptions and images — but errors may occur. We reserve the right to correct mistakes and update information without prior notice. Product availability and prices are subject to change and some items may be discontinued at any time.</p>
+
+        <h2 id="orders">4. Orders &amp; Payments</h2>
+        <ul>
+          <li>You agree that all information provided when placing an order is true, accurate and complete.</li>
+          <li>Payments must be completed using our authorized payment gateways (for example: Razorpay, Paytm, UPI, Credit/Debit Card).</li>
+          <li>We may cancel or refuse an order due to suspected fraud, pricing errors, or stock issues.</li>
+        </ul>
+
+        <h2 id="shipping">5. Shipping &amp; Delivery</h2>
+        <p>Delivery timelines shown at checkout are estimates and may vary depending on your location. We are not responsible for delays caused by third-party couriers, customs, weather, or other unforeseen events. Shipping charges (if applicable) are displayed at checkout.</p>
+
+        <h2 id="returns">6. Return &amp; Refund Policy</h2>
+        <p>Returns are accepted under these conditions:</p>
+        <ul>
+          <li>The item is unused and returned in its original packaging.</li>
+          <li>The return request is submitted within <strong>7 days</strong> from the delivery date.</li>
+        </ul>
+        <p>Once the returned product is received and inspected, we will process a refund or replacement where eligible. Certain items — such as consumables, customized products, or clearance sale items — may be non-returnable; specific exclusions will be noted on the product page.</p>
+
+        <h2 id="warranty">7. Warranty</h2>
+        <p>Some products may include a manufacturer warranty. Warranty terms (if any) will be specified on the product page or packaging. Warranty claims should be made directly as instructed in the product documentation or by contacting our support team.</p>
+
+        <h2 id="conduct">8. User Conduct</h2>
+        <p>When using our site you must not:</p>
+        <ul>
+          <li>Use the website for illegal activities.</li>
+          <li>Upload or distribute malware or malicious code.</li>
+          <li>Attempt to compromise the site’s security or interfere with servers.</li>
+        </ul>
+
+        <h2 id="ip">9. Intellectual Property</h2>
+        <p>All content on this site — including logos, text, graphics and product images — is the property of MinuteMech.shop and protected by copyright and trademark law. You may not copy, reproduce, or use site materials without written permission.</p>
+
+        <h2 id="thirdparty">10. Third-Party Links</h2>
+        <p>Our site may include links to third-party websites. We do not control and are not responsible for the content, privacy policies, or practices of those sites. Visiting third-party links is at your own risk.</p>
+
+        <h2 id="liability">11. Limitation of Liability</h2>
+        <p>To the fullest extent permitted by law, MinuteMech.shop will not be liable for indirect, incidental, or consequential damages arising from use of our products or services, shipping delays, or improper use/installation of products. Use of products is at your own risk.</p>
+
+        <h2 id="indemnification">12. Indemnification</h2>
+        <p>You agree to indemnify and hold harmless MinuteMech.shop, its affiliates, officers and employees from any claims or liabilities arising from your use of the website or breach of these Terms.</p>
+
+        <h2 id="changes">13. Changes to Terms</h2>
+        <p>We may update these Terms occasionally. The revised document will be posted on this page with an updated "Last Updated" date. Continued use of the site after changes indicates acceptance of the updated Terms.</p>
+
+        <h2 id="contact">14. Contact Information</h2>
+        <p>If you have questions about these Terms, please contact us:</p>
+        <p class="note"><strong>Email:</strong> <a href="mailto:support@minutemech.shop" style="color:inherit">support@minutemech.shop</a><br>
+        <strong>Website:</strong> <a href="https://www.minutemech.shop" style="color:inherit">https://www.minutemech.shop</a></p>
+
+        <div class="actions">
+          <button class="btn" onclick="window.print()">Print</button>
+          <a class="btn primary" href="mailto:support@minutemech.shop">Contact Support</a>
+        </div>
+
+        <footer>
+          <div class="muted">© <strong>MinuteMech.shop</strong> — All rights reserved.</div>
+          <div class="muted" style="margin-top:6px;">This page is provided for informational purposes only and does not create any contractual rights beyond those expressly set out in our order confirmations.</div>
+        </footer>
+      </section>
+    </article>
+  </div>
+
+  <script>
+    // Minimal enhancements: accessible focus outline, link behavior
+    (function(){
+      // Make internal anchors offset for small header spacing
+      function offsetAnchor(){
+        if(location.hash){
+          window.scrollBy(0,-12);
+        }
+      }
+      window.addEventListener('hashchange', offsetAnchor);
+      window.setTimeout(offsetAnchor,1);
+
+      // Smoothly highlight when arriving via anchor
+      document.querySelectorAll('nav.toc a').forEach(a=>{
+        a.addEventListener('click', ()=>{
+          document.querySelectorAll('.card').forEach(c=>c.style.transition='transform .45s');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
